@@ -16,10 +16,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-26T17:11:03Z",
-            "open_issues": 1619,
+            "open_issues": 1648,
             "owner": "react",
             "repo": "react",
-            "stars": 252835,
+            "stars": 252944,
             "topics": [
               "declarative",
               "frontend",
@@ -90,7 +90,7 @@
             "open_issues": 642,
             "owner": "atlassian",
             "repo": "react-beautiful-dnd",
-            "stars": 33875,
+            "stars": 33874,
             "topics": [
               "dnd",
               "drag",
@@ -209,7 +209,7 @@
             "open_issues": 682,
             "owner": "streamich",
             "repo": "react-use",
-            "stars": 43978,
+            "stars": 43977,
             "topics": []
           },
           "first_seen": "2026-09-13T16:57:23.271Z"
@@ -314,7 +314,7 @@
             "open_issues": 68,
             "owner": "cookpete",
             "repo": "react-player",
-            "stars": 10295,
+            "stars": 10297,
             "topics": [
               "audio",
               "dailymotion",
@@ -405,7 +405,7 @@
             "open_issues": 218,
             "owner": "nfl",
             "repo": "react-helmet",
-            "stars": 17429,
+            "stars": 17428,
             "topics": [
               "helmet",
               "react",
@@ -462,10 +462,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-09-11T10:17:07Z",
-            "open_issues": 576,
+            "open_issues": 577,
             "owner": "validatorjs",
             "repo": "validator.js",
-            "stars": 23735,
+            "stars": 23736,
             "topics": [
               "hacktoberfest",
               "input",
@@ -499,11 +499,11 @@
             "id": 1156960719,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T20:41:41Z",
-            "open_issues": 806,
+            "last_commit": "2026-11-29T20:24:22Z",
+            "open_issues": 829,
             "owner": "millionco",
             "repo": "react-doctor",
-            "stars": 15197,
+            "stars": 15196,
             "topics": [
               "agents",
               "code-review",
@@ -536,7 +536,7 @@
             "open_issues": 8,
             "owner": "vostride",
             "repo": "agent-qa",
-            "stars": 827,
+            "stars": 828,
             "topics": [
               "ai-agents",
               "ai-testing",
@@ -648,7 +648,7 @@
             "open_issues": 556,
             "owner": "winstonjs",
             "repo": "winston",
-            "stars": 24525,
+            "stars": 24524,
             "topics": []
           },
           "first_seen": "2026-08-28T23:01:12.201Z"
@@ -669,7 +669,7 @@
             "open_issues": 16,
             "owner": "lukeed",
             "repo": "clsx",
-            "stars": 9850,
+            "stars": 9849,
             "topics": []
           },
           "first_seen": "2026-08-28T23:01:12.201Z"
@@ -749,7 +749,7 @@
             "open_issues": 19,
             "owner": "openai",
             "repo": "openai-node",
-            "stars": 11286,
+            "stars": 11288,
             "topics": [
               "nodejs",
               "openai",
@@ -797,11 +797,11 @@
             "id": 177033748,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T18:22:29Z",
-            "open_issues": 297,
+            "last_commit": "2026-11-29T15:56:58Z",
+            "open_issues": 298,
             "owner": "changesets",
             "repo": "changesets",
-            "stars": 12607,
+            "stars": 12608,
             "topics": []
           },
           "first_seen": "2026-08-28T23:01:12.201Z"
@@ -825,10 +825,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-26T17:11:03Z",
-            "open_issues": 1619,
+            "open_issues": 1648,
             "owner": "react",
             "repo": "react",
-            "stars": 252835,
+            "stars": 252944,
             "topics": [
               "declarative",
               "frontend",
@@ -845,7 +845,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:53:26.560Z",
+    "last_updated": "2026-11-29T21:16:20.060Z",
     "original_repository_info": {
       "archived": false,
       "description": "The React developer's toolkit curated libraries, tools, and resources.",
