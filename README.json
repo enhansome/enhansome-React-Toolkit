@@ -15,11 +15,11 @@
             "id": 10270250,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:03:31Z",
-            "open_issues": 1647,
+            "last_commit": "2026-12-02T10:57:36Z",
+            "open_issues": 1678,
             "owner": "react",
             "repo": "react",
-            "stars": 252994,
+            "stars": 253036,
             "topics": [
               "declarative",
               "frontend",
@@ -206,7 +206,7 @@
             "language": "TypeScript",
             "license": "Unlicense",
             "last_commit": "2026-06-10T18:51:23Z",
-            "open_issues": 682,
+            "open_issues": 681,
             "owner": "streamich",
             "repo": "react-use",
             "stars": 43974,
@@ -236,7 +236,7 @@
             "open_issues": 0,
             "owner": "bvaughn",
             "repo": "react-virtualized",
-            "stars": 27074,
+            "stars": 27076,
             "topics": [
               "grid",
               "list",
@@ -263,11 +263,11 @@
             "id": 549650165,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T23:59:32Z",
-            "open_issues": 43,
+            "last_commit": "2026-12-02T10:05:46Z",
+            "open_issues": 44,
             "owner": "inokawa",
             "repo": "virtua",
-            "stars": 3774,
+            "stars": 3776,
             "topics": [
               "angular",
               "datagrid",
@@ -314,7 +314,7 @@
             "open_issues": 68,
             "owner": "cookpete",
             "repo": "react-player",
-            "stars": 10295,
+            "stars": 10297,
             "topics": [
               "audio",
               "dailymotion",
@@ -462,10 +462,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-09-11T10:17:07Z",
-            "open_issues": 579,
+            "open_issues": 581,
             "owner": "validatorjs",
             "repo": "validator.js",
-            "stars": 23735,
+            "stars": 23734,
             "topics": [
               "hacktoberfest",
               "input",
@@ -499,11 +499,11 @@
             "id": 1156960719,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T03:39:59Z",
-            "open_issues": 875,
+            "last_commit": "2026-12-02T11:32:55Z",
+            "open_issues": 475,
             "owner": "millionco",
             "repo": "react-doctor",
-            "stars": 15199,
+            "stars": 15245,
             "topics": [
               "agents",
               "code-review",
@@ -532,11 +532,11 @@
             "id": 1232322871,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-24T10:15:21Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-02T11:23:30Z",
+            "open_issues": 6,
             "owner": "vostride",
             "repo": "agent-qa",
-            "stars": 829,
+            "stars": 830,
             "topics": [
               "ai-agents",
               "ai-testing",
@@ -648,7 +648,7 @@
             "open_issues": 555,
             "owner": "winstonjs",
             "repo": "winston",
-            "stars": 24523,
+            "stars": 24526,
             "topics": []
           },
           "first_seen": "2026-08-28T23:01:12.201Z"
@@ -669,7 +669,7 @@
             "open_issues": 16,
             "owner": "lukeed",
             "repo": "clsx",
-            "stars": 9848,
+            "stars": 9850,
             "topics": []
           },
           "first_seen": "2026-08-28T23:01:12.201Z"
@@ -696,7 +696,7 @@
             "open_issues": 73,
             "owner": "dominictobias",
             "repo": "react-image-crop",
-            "stars": 4107,
+            "stars": 4108,
             "topics": [
               "crop-image",
               "javascript",
@@ -722,7 +722,7 @@
             "open_issues": 9,
             "owner": "tam315",
             "repo": "react-compare-image",
-            "stars": 410,
+            "stars": 411,
             "topics": []
           },
           "first_seen": "2026-08-28T23:01:12.201Z"
@@ -745,11 +745,11 @@
             "id": 438419937,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T02:50:32Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-02T03:14:43Z",
+            "open_issues": 5,
             "owner": "openai",
             "repo": "openai-node",
-            "stars": 11292,
+            "stars": 11293,
             "topics": [
               "nodejs",
               "openai",
@@ -770,11 +770,11 @@
             "id": 595176353,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T19:30:41Z",
+            "last_commit": "2026-12-01T16:39:22Z",
             "open_issues": 116,
             "owner": "anthropics",
             "repo": "anthropic-sdk-typescript",
-            "stars": 2198,
+            "stars": 2204,
             "topics": []
           },
           "first_seen": "2026-08-28T23:01:12.201Z"
@@ -797,11 +797,11 @@
             "id": 177033748,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T02:20:07Z",
-            "open_issues": 300,
+            "last_commit": "2026-12-02T00:19:41Z",
+            "open_issues": 304,
             "owner": "changesets",
             "repo": "changesets",
-            "stars": 12607,
+            "stars": 12606,
             "topics": []
           },
           "first_seen": "2026-08-28T23:01:12.201Z"
@@ -824,11 +824,11 @@
             "id": 10270250,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:03:31Z",
-            "open_issues": 1647,
+            "last_commit": "2026-12-02T10:57:36Z",
+            "open_issues": 1678,
             "owner": "react",
             "repo": "react",
-            "stars": 252994,
+            "stars": 253036,
             "topics": [
               "declarative",
               "frontend",
@@ -845,7 +845,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:48:28.574Z",
+    "last_updated": "2026-12-02T11:45:50.073Z",
     "original_repository_info": {
       "archived": false,
       "description": "The React developer's toolkit curated libraries, tools, and resources.",
