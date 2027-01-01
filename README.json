@@ -1,863 +1,1098 @@
 {
   "items": [
     {
-      "description": "The starting point — directly from the React team.",
+      "description": null,
       "items": [
         {
-          "node_type": "item",
-          "title": "React Repository",
-          "description": "react/react",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "The library for web and native user interfaces.",
-            "homepage": "https://react.dev",
-            "id": 10270250,
-            "language": "JavaScript",
-            "license": "MIT",
-            "last_commit": "2026-12-02T10:57:36Z",
-            "open_issues": 1678,
-            "owner": "react",
-            "repo": "react",
-            "stars": 253036,
-            "topics": [
-              "declarative",
-              "frontend",
-              "javascript",
-              "library",
-              "react",
-              "ui"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Official Resources"
-    },
-    {
-      "description": "Client-side navigation and URL management.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "Wouter",
-          "description": "A minimalist-friendly ~2.1KB routing for React and Preact.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "🥢 A minimalist-friendly ~2.2KB routing for React and Preact",
-            "homepage": "https://npm.im/wouter",
-            "id": 180418592,
-            "language": "TypeScript",
-            "license": "Unlicense",
-            "last_commit": "2026-11-27T15:28:03Z",
-            "open_issues": 31,
-            "owner": "molefrog",
-            "repo": "wouter",
-            "stars": 7921,
-            "topics": [
-              "hacktoberfest",
-              "microlibrary",
-              "preact",
-              "react",
-              "react-hooks",
-              "react-router",
-              "router",
-              "typescript",
-              "zero-dependency"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Routing"
-    },
-    {
-      "description": "Libraries for building intuitive drag-and-drop interactions.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "React Beautiful DnD",
-          "description": "A powerful and beautiful drag-and-drop library for lists with React.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "Beautiful and accessible drag and drop for lists with React",
-            "homepage": "https://react-beautiful-dnd.netlify.app",
-            "id": 99761907,
-            "language": "JavaScript",
-            "license": "NOASSERTION",
-            "last_commit": "2025-08-18T04:35:31Z",
-            "open_issues": 642,
-            "owner": "atlassian",
-            "repo": "react-beautiful-dnd",
-            "stars": 33874,
-            "topics": [
-              "dnd",
-              "drag",
-              "drag-and-drop",
-              "react",
-              "reordering",
-              "sortable"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "Park UI",
+              "description": "Beautiful designed components build with Ark UI and Panda CSS.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Beautifully designed components built with Ark UI and Panda CSS that work with a variety of JS frameworks.",
+                "homepage": "https://park-ui.com",
+                "id": 673803983,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-12-15T07:04:24Z",
+                "open_issues": 26,
+                "owner": "chakra-ui",
+                "repo": "park-ui",
+                "stars": 2399,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Orbit",
+              "description": "React components of open-source Orbit design system by Kiwi.com.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "React components of open-source Orbit design system by Kiwi.com",
+                "homepage": "https://orbit.kiwi",
+                "id": 121522380,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-07-06T12:56:45Z",
+                "open_issues": 49,
+                "owner": "kiwicom",
+                "repo": "orbit",
+                "stars": 1436,
+                "topics": [
+                  "component",
+                  "component-library",
+                  "design-system",
+                  "hacktoberfest",
+                  "kiwi",
+                  "kiwicom",
+                  "orbit",
+                  "react",
+                  "styled-components"
+                ]
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            },
+            {
+              "node_type": "item",
+              "title": "dotUI",
+              "description": "Minimalist component library focused on simplicity and performance.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The design system studio for humans and agents.",
+                "homepage": "https://dotui.org",
+                "id": 768678642,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-11-04T14:17:47Z",
+                "open_issues": 26,
+                "owner": "mehdibha",
+                "repo": "dotUI",
+                "stars": 1374,
+                "topics": [
+                  "base-ui",
+                  "components",
+                  "react",
+                  "react-aria-components",
+                  "shadcn",
+                  "tailwindcss",
+                  "tanstack-start",
+                  "ui"
+                ]
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            }
+          ],
+          "description": "Component libraries and design systems to build polished interfaces fast.",
+          "node_type": "group",
+          "title": "UI Frameworks & Libraries"
         },
         {
-          "node_type": "item",
-          "title": "SortableJS",
-          "description": "A React wrapper for SortableJS, a library for reorderable drag-and-drop lists.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "React bindings for SortableJS",
-            "homepage": "http://sortablejs.github.io/react-sortablejs/",
-            "id": 53563895,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2023-12-06T13:47:48Z",
-            "open_issues": 109,
-            "owner": "SortableJS",
-            "repo": "react-sortablejs",
-            "stars": 2169,
-            "topics": [
-              "drag-and-drop",
-              "draggable",
-              "multidrag",
-              "react",
-              "sortable"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "React Content Loader",
+              "description": "SVG-Powered component to easily create skeleton loadings.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "⚪ SVG-Powered component to easily create skeleton loadings.",
+                "homepage": "https://skeletonreact.com",
+                "id": 79509385,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-01-22T16:36:19Z",
+                "open_issues": 24,
+                "owner": "danilowoz",
+                "repo": "react-content-loader",
+                "stars": 13998,
+                "topics": [
+                  "facebook-cards-loaders",
+                  "hacktoberfest",
+                  "loader",
+                  "loading",
+                  "placeholder",
+                  "react",
+                  "react-native",
+                  "react-native-components",
+                  "skeleton",
+                  "skeleton-screen",
+                  "svg"
+                ]
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Cmdk",
+              "description": "Fast, composable, unstyled command menu for React.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Fast, unstyled command menu React component.",
+                "homepage": null,
+                "id": 514395914,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2025-10-29T04:13:58Z",
+                "open_issues": 93,
+                "owner": "dip",
+                "repo": "cmdk",
+                "stars": 13623,
+                "topics": [
+                  "combobox",
+                  "command-menu",
+                  "command-palette",
+                  "radix-ui",
+                  "react"
+                ]
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            },
+            {
+              "node_type": "item",
+              "title": "React Image Crop",
+              "description": "A responsive image cropping tool for React.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A responsive image cropping tool for React",
+                "homepage": null,
+                "id": 43984013,
+                "language": "TypeScript",
+                "license": "ISC",
+                "last_commit": "2026-12-22T23:32:27Z",
+                "open_issues": 16,
+                "owner": "dominictobias",
+                "repo": "react-image-crop",
+                "stars": 4106,
+                "topics": [
+                  "crop-image",
+                  "javascript",
+                  "react",
+                  "responsive"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "React Compare Image",
+              "description": "React component to compare two images with a slider",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "React component to compare two images with a slider",
+                "homepage": "https://react-compare-image.yuuniworks.com",
+                "id": 134489592,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-09-30T06:28:02Z",
+                "open_issues": 9,
+                "owner": "tam315",
+                "repo": "react-compare-image",
+                "stars": 409,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "allratestoday-widget",
+              "description": "MIT currency converter and official exchange rate card for React, also available for Vue and Astro. Works without an API key.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Free embeddable currency converter and official central-bank rate widgets for React, Vue, Astro and plain HTML",
+                "homepage": "https://allratestoday.com/widget/",
+                "id": 1442062676,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2027-01-01T13:15:41Z",
+                "open_issues": 0,
+                "owner": "AllRates-Today",
+                "repo": "allratestoday-widget",
+                "stars": 0,
+                "topics": [
+                  "allratestoday",
+                  "astro",
+                  "currency",
+                  "currency-conversion",
+                  "currency-converter",
+                  "exchange-rate-api",
+                  "exchange-rates",
+                  "forex",
+                  "react",
+                  "vue",
+                  "widget"
+                ]
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            }
+          ],
+          "description": "Spinners, tooltips, command menus, image tools, and other useful additions.",
+          "node_type": "group",
+          "title": "Miscellaneous"
+        }
+      ],
+      "title": "UI & Styling"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "Hello Pangea DnD",
+              "description": "The maintained fork of React Beautiful DnD, for accessible drag and drop in lists.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "💅 Beautiful and accessible drag and drop for lists with React. ⭐️ Star to support our work!",
+                "homepage": "https://dnd.hellopangea.com",
+                "id": 321362240,
+                "language": "TypeScript",
+                "license": "NOASSERTION",
+                "last_commit": "2027-01-01T07:27:20Z",
+                "open_issues": 148,
+                "owner": "hello-pangea",
+                "repo": "dnd",
+                "stars": 4060,
+                "topics": [
+                  "dnd",
+                  "drag",
+                  "drag-and-drop",
+                  "forked",
+                  "react",
+                  "react-beautiful-dnd",
+                  "react-component",
+                  "react-drag-and-drop",
+                  "react-draggable",
+                  "react-sortable",
+                  "reordering",
+                  "sortable",
+                  "typescript"
+                ]
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            },
+            {
+              "node_type": "item",
+              "title": "SortableJS",
+              "description": "A React wrapper for SortableJS, a library for reorderable drag-and-drop lists.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "React bindings for SortableJS",
+                "homepage": "http://sortablejs.github.io/react-sortablejs/",
+                "id": 53563895,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2023-12-06T13:47:48Z",
+                "open_issues": 109,
+                "owner": "SortableJS",
+                "repo": "react-sortablejs",
+                "stars": 2166,
+                "topics": [
+                  "drag-and-drop",
+                  "draggable",
+                  "multidrag",
+                  "react",
+                  "sortable"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            }
+          ],
+          "description": "Libraries for building intuitive drag-and-drop interactions.",
+          "node_type": "group",
+          "title": "Drag & Drop"
         },
         {
-          "node_type": "item",
-          "title": "React Dragula",
-          "description": "A drag-and-drop library for React based on Dragula.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": ":ok_hand: Drag and drop so simple it hurts",
-            "homepage": "http://bevacqua.github.io/react-dragula",
-            "id": 40202688,
-            "language": "JavaScript",
-            "license": "MIT",
-            "last_commit": "2020-09-09T17:28:40Z",
-            "open_issues": 25,
-            "owner": "bevacqua",
-            "repo": "react-dragula",
-            "stars": 996,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Drag & Drop"
-    },
-    {
-      "description": "Component libraries and design systems to build polished interfaces fast.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "Ivy Tendril",
-          "description": "Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "AI agents can now write 99% of the code. This changes what it means to be a developer. Our role shifts to knowing \"what good looks like\". To do that, we need completely new developer tools. Tendril is what replaces your IDE in an agentic era. ",
-            "homepage": "https://ivy.app",
-            "id": 1211796176,
-            "language": "C#",
-            "license": "NOASSERTION",
-            "last_commit": "2026-11-30T11:29:36Z",
-            "open_issues": 175,
-            "owner": "Ivy-Interactive",
-            "repo": "Ivy-Tendril",
-            "stars": 204,
-            "topics": [
-              "agentic-coding",
-              "agentic-workflow",
-              "chatgpt",
-              "claude-code",
-              "codex",
-              "gemini",
-              "git",
-              "opencode",
-              "software-factory"
-            ]
-          },
-          "first_seen": "2026-09-13T16:57:23.271Z"
-        }
-      ],
-      "title": "UI Frameworks & Libraries"
-    },
-    {
-      "description": "Curated collections of reusable custom hooks.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "React Use",
-          "description": "A library of essential React hooks.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "React Hooks — 👍",
-            "homepage": "http://streamich.github.io/react-use",
-            "id": 154950925,
-            "language": "TypeScript",
-            "license": "Unlicense",
-            "last_commit": "2026-06-10T18:51:23Z",
-            "open_issues": 681,
-            "owner": "streamich",
-            "repo": "react-use",
-            "stars": 43974,
-            "topics": []
-          },
-          "first_seen": "2026-09-13T16:57:23.271Z"
-        }
-      ],
-      "title": "Hooks"
-    },
-    {
-      "description": "Render massive lists and grids without sacrificing performance.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "React Virtualized",
-          "description": "A set of React components for efficiently rendering large lists and tabular data.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "React components for efficiently rendering large lists and tabular data",
-            "homepage": "https://react-virtualized-docs.vercel.app",
-            "id": 45431898,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-11-25T22:30:57Z",
-            "open_issues": 0,
-            "owner": "bvaughn",
-            "repo": "react-virtualized",
-            "stars": 27076,
-            "topics": [
-              "grid",
-              "list",
-              "listview",
-              "performance",
-              "react",
-              "react-components",
-              "tabular-data",
-              "virtualization",
-              "windowing"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "Google Maps React",
+              "description": "A library for embedding Google Maps into React applications.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Google map library for react that allows rendering components as markers :tada:",
+                "homepage": "http://googlemapreact.github.io/google-map-react/",
+                "id": 37191958,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-02-17T16:42:57Z",
+                "open_issues": 158,
+                "owner": "GoogleMapReact",
+                "repo": "google-map-react",
+                "stars": 6486,
+                "topics": [
+                  "component",
+                  "google",
+                  "map",
+                  "maps",
+                  "react"
+                ]
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            }
+          ],
+          "description": "Map rendering and geolocation components for React.",
+          "node_type": "group",
+          "title": "Maps"
         },
         {
-          "node_type": "item",
-          "title": "Virtua",
-          "description": "A virtual list and grid library for React.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A zero-config, fast and small virtual list, grid and masonry component for React, Vue, Solid, Svelte and Angular.",
-            "homepage": "https://inokawa.github.io/virtua/",
-            "id": 549650165,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-12-02T10:05:46Z",
-            "open_issues": 44,
-            "owner": "inokawa",
-            "repo": "virtua",
-            "stars": 3776,
-            "topics": [
-              "angular",
-              "datagrid",
-              "datatable",
-              "headlessui",
-              "infinite-scroll",
-              "masonry",
-              "performance",
-              "react",
-              "react-component",
-              "scrolling",
-              "solid",
-              "svelte",
-              "tabular-data",
-              "virtual-list",
-              "virtual-scroll",
-              "virtualization",
-              "virtualized",
-              "vue",
-              "windowing"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Virtualization"
-    },
-    {
-      "description": "Playback, recording, and programmatic video creation.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "React Player",
-          "description": "A React component for playing a variety of URLs, including YouTube, SoundCloud, and more.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A React component for playing a variety of URLs, including file paths, YouTube, Facebook, Twitch, SoundCloud, Streamable, Vimeo, Wistia and DailyMotion",
-            "homepage": "https://cookpete.github.io/react-player",
-            "id": 40963709,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-10-03T00:25:13Z",
-            "open_issues": 68,
-            "owner": "cookpete",
-            "repo": "react-player",
-            "stars": 10297,
-            "topics": [
-              "audio",
-              "dailymotion",
-              "dash",
-              "facebook",
-              "hls",
-              "media",
-              "player",
-              "react",
-              "soundcloud",
-              "streamable",
-              "twitch",
-              "video",
-              "vimeo",
-              "wistia",
-              "youtube"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "React-PDF by wojtekmaj",
+              "description": "Display existing PDF files in your React app.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Display PDFs in your React app as easily as if they were images.",
+                "homepage": "https://projects.wojtekmaj.pl/react-pdf",
+                "id": 64670477,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-12-30T02:14:52Z",
+                "open_issues": 15,
+                "owner": "wojtekmaj",
+                "repo": "react-pdf",
+                "stars": 11203,
+                "topics": [
+                  "pdf",
+                  "pdf-viewer",
+                  "react"
+                ]
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            }
+          ],
+          "description": "Generate and display PDF documents within React.",
+          "node_type": "group",
+          "title": "PDFs"
         },
         {
-          "node_type": "item",
-          "title": "React Webcam",
-          "description": "A React component for accessing the user's webcam.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Webcam component",
-            "homepage": "https://codepen.io/mozmorris/pen/JLZdoP",
-            "id": 27957693,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-03-10T15:04:48Z",
-            "open_issues": 67,
-            "owner": "mozmorris",
-            "repo": "react-webcam",
-            "stars": 1753,
-            "topics": [
-              "getusermedia",
-              "react",
-              "reactjs",
-              "webcam",
-              "webcam-component"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "React Player",
+              "description": "A React component for playing a variety of URLs, including YouTube, SoundCloud, and more.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A React component for playing a variety of URLs, including file paths, YouTube, Facebook, Twitch, SoundCloud, Streamable, Vimeo, Wistia and DailyMotion",
+                "homepage": "https://cookpete.github.io/react-player",
+                "id": 40963709,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-10-03T00:25:13Z",
+                "open_issues": 69,
+                "owner": "cookpete",
+                "repo": "react-player",
+                "stars": 10309,
+                "topics": [
+                  "audio",
+                  "dailymotion",
+                  "dash",
+                  "facebook",
+                  "hls",
+                  "media",
+                  "player",
+                  "react",
+                  "soundcloud",
+                  "streamable",
+                  "twitch",
+                  "video",
+                  "vimeo",
+                  "wistia",
+                  "youtube"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "React Webcam",
+              "description": "A React component for accessing the user's webcam.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Webcam component",
+                "homepage": "https://codepen.io/mozmorris/pen/JLZdoP",
+                "id": 27957693,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-03-10T15:04:48Z",
+                "open_issues": 66,
+                "owner": "mozmorris",
+                "repo": "react-webcam",
+                "stars": 1752,
+                "topics": [
+                  "getusermedia",
+                  "react",
+                  "reactjs",
+                  "webcam",
+                  "webcam-component"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            }
+          ],
+          "description": "Playback, recording, and programmatic video creation.",
+          "node_type": "group",
+          "title": "Audio & Video"
+        }
+      ],
+      "title": "Components"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "agent-qa",
+              "description": "Self-improving QA agent for natural-language browser tests with persistent memory and self-healing execution.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Open-source self-improving QA agent for software teams. A test harness with memory. Write tests in natural language for web and mobile. agent-qa learns from every run, adapts to UI changes, and catches regressions before you ship.",
+                "homepage": "https://vostride.com",
+                "id": 1232322871,
+                "language": "TypeScript",
+                "license": "Apache-2.0",
+                "last_commit": "2027-01-01T20:37:00Z",
+                "open_issues": 7,
+                "owner": "vostride",
+                "repo": "vostride",
+                "stars": 851,
+                "topics": [
+                  "ai-agents",
+                  "ai-testing",
+                  "anthropic",
+                  "autonomous-agents",
+                  "browser-automation",
+                  "chatgpt",
+                  "claude-code",
+                  "clawdbot",
+                  "codex",
+                  "developer-tools",
+                  "dsh-plugin",
+                  "end-to-end-testing",
+                  "fair-source",
+                  "frontend",
+                  "mcp",
+                  "mcp-server",
+                  "mcp-tools",
+                  "model-context-protocol",
+                  "openai",
+                  "playwright"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            }
+          ],
+          "description": "Unit, integration, and end-to-end testing for React apps.",
+          "node_type": "group",
+          "title": "Testing"
         },
         {
-          "node_type": "item",
-          "title": "React Sound",
-          "description": "A sound component to play audio in your React applications.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Sound component to play audio in your web apps",
-            "homepage": null,
-            "id": 37271100,
-            "language": "JavaScript",
-            "license": "ISC",
-            "last_commit": "2024-08-19T08:12:01Z",
-            "open_issues": 33,
-            "owner": "leoasis",
-            "repo": "react-sound",
-            "stars": 489,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Audio & Video"
-    },
-    {
-      "description": "Manage meta tags, titles, and structured data for better discoverability.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "React Helmet",
-          "description": "A reusable React component that manages changes to the document head.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A document head manager for React",
-            "homepage": null,
-            "id": 37627792,
-            "language": "JavaScript",
-            "license": "MIT",
-            "last_commit": "2023-07-18T19:57:38Z",
-            "open_issues": 218,
-            "owner": "nfl",
-            "repo": "react-helmet",
-            "stars": 17428,
-            "topics": [
-              "helmet",
-              "react",
-              "side-effect"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "React Doctor",
+              "description": "AI-powered diagnostic tool that analyzes your React code for performance issues, security problems, and best practices.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Your agent writes bad React. This catches it",
+                "homepage": "https://react.doctor",
+                "id": 1156960719,
+                "language": "TypeScript",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-21T16:28:39Z",
+                "open_issues": 540,
+                "owner": "millionco",
+                "repo": "react-doctor",
+                "stars": 15386,
+                "topics": [
+                  "agents",
+                  "code-review",
+                  "doctor",
+                  "react",
+                  "skill"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            }
+          ],
+          "description": "Debugging and inspection tools for React applications.",
+          "node_type": "group",
+          "title": "DevTools"
         },
         {
-          "node_type": "item",
-          "title": "Next SEO",
-          "description": "A plugin that makes managing SEO easier in Next.js projects.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Next SEO is a plug in that makes managing your SEO easier in Next.js projects.",
-            "homepage": null,
-            "id": 137128945,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-07-29T19:47:06Z",
-            "open_issues": 9,
-            "owner": "garmeeh",
-            "repo": "next-seo",
-            "stars": 8546,
-            "topics": [
-              "hacktoberfest",
-              "hacktoberfest-accepted",
-              "json-ld",
-              "nextjs",
-              "react",
-              "seo",
-              "typescript"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "React Lazy Load",
+              "description": "A library that helps you defer loading content in your React application until it becomes visible in the viewport.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "React component that renders children elements when they enter the viewport.",
+                "homepage": null,
+                "id": 31480732,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2024-10-14T15:10:54Z",
+                "open_issues": 20,
+                "owner": "loktar00",
+                "repo": "react-lazy-load",
+                "stars": 982,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            }
+          ],
+          "description": "Identify and eliminate render bottlenecks before they reach users.",
+          "node_type": "group",
+          "title": "Performance Optimization"
         }
       ],
-      "title": "Search Engine Optimization"
+      "title": "Tooling"
     },
     {
-      "description": "Schema definition and runtime validation for forms and APIs.",
+      "description": null,
       "items": [
         {
-          "node_type": "item",
-          "title": "Validator",
-          "description": "A library for string validation and sanitization.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "String validation",
-            "homepage": null,
-            "id": 965782,
-            "language": "JavaScript",
-            "license": "MIT",
-            "last_commit": "2026-09-11T10:17:07Z",
-            "open_issues": 581,
-            "owner": "validatorjs",
-            "repo": "validator.js",
-            "stars": 23734,
-            "topics": [
-              "hacktoberfest",
-              "input",
-              "javascript",
-              "node",
-              "sanitization",
-              "sanitize",
-              "validate",
-              "validation",
-              "validations",
-              "validator"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Validations"
-    },
-    {
-      "description": "Debugging and inspection tools for React applications.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "React Doctor",
-          "description": "AI-powered diagnostic tool that analyzes your React code for performance issues, security problems, and best practices.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Your agent writes bad React. This catches it",
-            "homepage": "https://react.doctor",
-            "id": 1156960719,
-            "language": "TypeScript",
-            "license": "NOASSERTION",
-            "last_commit": "2026-12-02T11:32:55Z",
-            "open_issues": 475,
-            "owner": "millionco",
-            "repo": "react-doctor",
-            "stars": 15245,
-            "topics": [
-              "agents",
-              "code-review",
-              "doctor",
-              "react",
-              "skill"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "DevTools"
-    },
-    {
-      "description": "Unit, integration, and end-to-end testing for React apps.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "agent-qa",
-          "description": "Self-improving QA agent for natural-language browser tests with persistent memory and self-healing execution.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Open-source self-improving QA agent for software teams. A test harness with memory. Write tests in natural language for web and mobile. agent-qa learns from every run, adapts to UI changes, and catches regressions before you ship.",
-            "homepage": "https://vostride.com",
-            "id": 1232322871,
-            "language": "TypeScript",
-            "license": "NOASSERTION",
-            "last_commit": "2026-12-02T11:23:30Z",
-            "open_issues": 6,
-            "owner": "vostride",
-            "repo": "agent-qa",
-            "stars": 830,
-            "topics": [
-              "ai-agents",
-              "ai-testing",
-              "anthropic",
-              "autonomous-agents",
-              "browser-automation",
-              "chatgpt",
-              "claude-code",
-              "clawdbot",
-              "codex",
-              "developer-tools",
-              "dsh-plugin",
-              "end-to-end-testing",
-              "fair-source",
-              "frontend",
-              "mcp",
-              "mcp-server",
-              "mcp-tools",
-              "model-context-protocol",
-              "openai",
-              "playwright"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Testing"
-    },
-    {
-      "description": "Identify and eliminate render bottlenecks before they reach users.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "React Lazy Load",
-          "description": "A library that helps you defer loading content in your React application until it becomes visible in the viewport.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "React component that renders children elements when they enter the viewport.",
-            "homepage": null,
-            "id": 31480732,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2024-10-14T15:10:54Z",
-            "open_issues": 20,
-            "owner": "loktar00",
-            "repo": "react-lazy-load",
-            "stars": 981,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Performance Optimization"
-    },
-    {
-      "description": "Load only what's needed, when it's needed.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "React Loadable",
-          "description": "A higher order component for loading components with dynamic imports.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": ":hourglass_flowing_sand: A higher order component for loading components with promises.",
-            "homepage": null,
-            "id": 84476389,
-            "language": "JavaScript",
-            "license": "MIT",
-            "last_commit": "2024-07-10T11:51:12Z",
-            "open_issues": 34,
-            "owner": "jamiebuilds",
-            "repo": "react-loadable",
-            "stars": 16490,
-            "topics": [
-              "async",
-              "babel-plugin",
-              "code-splitting",
-              "imports",
-              "loading",
-              "react",
-              "server-side-rendering",
-              "ssr",
-              "webpack"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Code Splitting"
-    },
-    {
-      "description": "Essential helpers for dates, logging, immutability, and more.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "Winston",
-          "description": "A logger for just about everything.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A logger for just about everything.",
-            "homepage": "http://github.com/winstonjs/winston",
-            "id": 1206546,
-            "language": "JavaScript",
-            "license": "MIT",
-            "last_commit": "2026-07-20T19:12:28Z",
-            "open_issues": 555,
-            "owner": "winstonjs",
-            "repo": "winston",
-            "stars": 24526,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "React Use",
+              "description": "A library of essential React hooks.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "React Hooks — 👍",
+                "homepage": "http://streamich.github.io/react-use",
+                "id": 154950925,
+                "language": "TypeScript",
+                "license": "Unlicense",
+                "last_commit": "2026-06-10T18:51:23Z",
+                "open_issues": 692,
+                "owner": "streamich",
+                "repo": "react-use",
+                "stars": 43946,
+                "topics": []
+              },
+              "first_seen": "2026-09-13T16:57:23.271Z"
+            }
+          ],
+          "description": "Curated collections of reusable custom hooks.",
+          "node_type": "group",
+          "title": "Hooks"
         },
         {
-          "node_type": "item",
-          "title": "clsx",
-          "description": "A tiny utility for constructing className strings conditionally in React components.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A tiny (239B) utility for constructing `className` strings conditionally.",
-            "homepage": null,
-            "id": 163027171,
-            "language": "JavaScript",
-            "license": "MIT",
-            "last_commit": "2024-06-10T15:48:22Z",
-            "open_issues": 16,
-            "owner": "lukeed",
-            "repo": "clsx",
-            "stars": 9850,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Utilities"
-    },
-    {
-      "description": "Spinners, tooltips, command menus, image tools, and other useful additions.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "React Image Crop",
-          "description": "A responsive image cropping tool for React.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A responsive image cropping tool for React",
-            "homepage": null,
-            "id": 43984013,
-            "language": "TypeScript",
-            "license": "ISC",
-            "last_commit": "2026-06-21T18:33:47Z",
-            "open_issues": 73,
-            "owner": "dominictobias",
-            "repo": "react-image-crop",
-            "stars": 4108,
-            "topics": [
-              "crop-image",
-              "javascript",
-              "react",
-              "responsive"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "React Virtualized",
+              "description": "A set of React components for efficiently rendering large lists and tabular data.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "React components for efficiently rendering large lists and tabular data",
+                "homepage": "https://react-virtualized-docs.vercel.app",
+                "id": 45431898,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-12-27T14:11:51Z",
+                "open_issues": 1,
+                "owner": "bvaughn",
+                "repo": "react-virtualized",
+                "stars": 27073,
+                "topics": [
+                  "grid",
+                  "list",
+                  "listview",
+                  "performance",
+                  "react",
+                  "react-components",
+                  "tabular-data",
+                  "virtualization",
+                  "windowing"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Virtua",
+              "description": "A virtual list and grid library for React.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A zero-config, fast and small virtual list, grid and masonry component for React, Vue, Solid, Svelte and Angular.",
+                "homepage": "https://inokawa.github.io/virtua/",
+                "id": 549650165,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-12-26T06:25:32Z",
+                "open_issues": 58,
+                "owner": "inokawa",
+                "repo": "virtua",
+                "stars": 3785,
+                "topics": [
+                  "angular",
+                  "datagrid",
+                  "datatable",
+                  "headlessui",
+                  "infinite-scroll",
+                  "masonry",
+                  "performance",
+                  "react",
+                  "react-component",
+                  "scrolling",
+                  "solid",
+                  "svelte",
+                  "tabular-data",
+                  "virtual-list",
+                  "virtual-scroll",
+                  "virtualization",
+                  "virtualized",
+                  "vue",
+                  "windowing"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            }
+          ],
+          "description": "Render massive lists and grids without sacrificing performance.",
+          "node_type": "group",
+          "title": "Virtualization"
         },
         {
-          "node_type": "item",
-          "title": "React Compare Image",
-          "description": "React component to compare two images with a slider",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "React component to compare two images with a slider",
-            "homepage": "https://react-compare-image.yuuniworks.com",
-            "id": 134489592,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-09-30T06:28:02Z",
-            "open_issues": 9,
-            "owner": "tam315",
-            "repo": "react-compare-image",
-            "stars": 411,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
-        }
-      ],
-      "title": "Miscellaneous"
-    },
-    {
-      "description": "Integrate language models and run ML inference directly in your React app.",
-      "items": [
-        {
-          "node_type": "item",
-          "title": "OpenAI Node SDK",
-          "description": "Official OpenAI SDK for TypeScript/JavaScript to integrate GPT models into your React applications.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Official JavaScript / TypeScript library for the OpenAI API",
-            "homepage": "https://www.npmjs.com/package/openai",
-            "id": 438419937,
-            "language": "TypeScript",
-            "license": "Apache-2.0",
-            "last_commit": "2026-12-02T03:14:43Z",
-            "open_issues": 5,
-            "owner": "openai",
-            "repo": "openai-node",
-            "stars": 11293,
-            "topics": [
-              "nodejs",
-              "openai",
-              "typescript"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "Next SEO",
+              "description": "A plugin that makes managing SEO easier in Next.js projects.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Next SEO is a plug in that makes managing your SEO easier in Next.js projects.",
+                "homepage": null,
+                "id": 137128945,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-07-29T19:47:06Z",
+                "open_issues": 11,
+                "owner": "garmeeh",
+                "repo": "next-seo",
+                "stars": 8556,
+                "topics": [
+                  "hacktoberfest",
+                  "hacktoberfest-accepted",
+                  "json-ld",
+                  "nextjs",
+                  "react",
+                  "seo",
+                  "typescript"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "React Helmet Async",
+              "description": "Manages the document head without race conditions on the server. The maintained alternative to React Helmet.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Thread-safe Helmet for React 16+ and friends",
+                "homepage": null,
+                "id": 115991024,
+                "language": "TypeScript",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-27T09:34:29Z",
+                "open_issues": 5,
+                "owner": "staylor",
+                "repo": "react-helmet-async",
+                "stars": 2303,
+                "topics": [
+                  "helmet",
+                  "react",
+                  "reactjs"
+                ]
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            }
+          ],
+          "description": "Manage meta tags, titles, and structured data for better discoverability.",
+          "node_type": "group",
+          "title": "Search Engine Optimization"
         },
         {
-          "node_type": "item",
-          "title": "Anthropic SDK",
-          "description": "Official Anthropic TypeScript SDK for integrating Claude AI into your React applications.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Access to Anthropic's safety-first language model APIs in TypeScript",
-            "homepage": "https://www.npmjs.com/package/@anthropic-ai/sdk",
-            "id": 595176353,
-            "language": "TypeScript",
-            "license": "Apache-2.0",
-            "last_commit": "2026-12-01T16:39:22Z",
-            "open_issues": 116,
-            "owner": "anthropics",
-            "repo": "anthropic-sdk-typescript",
-            "stars": 2204,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "Winston",
+              "description": "A logger for just about everything.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A logger for just about everything.",
+                "homepage": "http://github.com/winstonjs/winston",
+                "id": 1206546,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-07-20T19:12:28Z",
+                "open_issues": 564,
+                "owner": "winstonjs",
+                "repo": "winston",
+                "stars": 24519,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "clsx",
+              "description": "A tiny utility for constructing className strings conditionally in React components.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A tiny (239B) utility for constructing `className` strings conditionally.",
+                "homepage": null,
+                "id": 163027171,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-12-03T07:14:43Z",
+                "open_issues": 21,
+                "owner": "lukeed",
+                "repo": "clsx",
+                "stars": 9858,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            }
+          ],
+          "description": "Essential helpers for dates, logging, immutability, and more.",
+          "node_type": "group",
+          "title": "Utilities"
         }
       ],
-      "title": "AI & LLM Integration"
+      "title": "Advanced"
     },
     {
-      "description": "Manage multiple packages in a single repository efficiently.",
+      "description": null,
       "items": [
         {
-          "node_type": "item",
-          "title": "Changesets",
-          "description": "A workflow tool for managing versioning and changelogs in monorepos with multiple packages.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "🦋 A tool to manage versioning and changelogs with a focus on monorepos",
-            "homepage": "https://changesets.dev",
-            "id": 177033748,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-12-02T00:19:41Z",
-            "open_issues": 304,
-            "owner": "changesets",
-            "repo": "changesets",
-            "stars": 12606,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "Changesets",
+              "description": "A workflow tool for managing versioning and changelogs in monorepos with multiple packages.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "🦋 A tool to manage versioning and changelogs with a focus on monorepos",
+                "homepage": "https://changesets.dev",
+                "id": 177033748,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-12-31T13:30:10Z",
+                "open_issues": 316,
+                "owner": "changesets",
+                "repo": "changesets",
+                "stars": 12645,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            }
+          ],
+          "description": "Manage multiple packages in a single repository efficiently.",
+          "node_type": "group",
+          "title": "Monorepo Tools"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "OpenAI Node SDK",
+              "description": "Official OpenAI SDK for TypeScript and JavaScript, to call its models from your server.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official JavaScript / TypeScript library for the OpenAI API",
+                "homepage": "https://www.npmjs.com/package/openai",
+                "id": 438419937,
+                "language": "TypeScript",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-30T23:22:53Z",
+                "open_issues": 23,
+                "owner": "openai",
+                "repo": "openai-node",
+                "stars": 11353,
+                "topics": [
+                  "nodejs",
+                  "openai",
+                  "typescript"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Anthropic SDK",
+              "description": "Official Anthropic SDK for TypeScript, to call Claude models from your server.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Access to Anthropic's safety-first language model APIs in TypeScript",
+                "homepage": "https://www.npmjs.com/package/@anthropic-ai/sdk",
+                "id": 595176353,
+                "language": "TypeScript",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-22T18:33:11Z",
+                "open_issues": 163,
+                "owner": "anthropics",
+                "repo": "anthropic-sdk-typescript",
+                "stars": 2244,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Claude Agent SDK",
+              "description": "Build agents with the capabilities of Claude Code: they read files, run commands and use tools.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1065482259,
+                "language": "Shell",
+                "license": null,
+                "last_commit": "2026-12-28T19:26:07Z",
+                "open_issues": 280,
+                "owner": "anthropics",
+                "repo": "claude-agent-sdk-typescript",
+                "stars": 1986,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Google Gen AI SDK",
+              "description": "Official Google SDK for Gemini models in TypeScript and JavaScript.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "TypeScript/JavaScript SDK for Gemini and Vertex AI.",
+                "homepage": "https://googleapis.github.io/js-genai/",
+                "id": 899744532,
+                "language": "TypeScript",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-23T21:05:38Z",
+                "open_issues": 200,
+                "owner": "googleapis",
+                "repo": "js-genai",
+                "stars": 1747,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            }
+          ],
+          "description": "SDKs, agent frameworks and protocols to connect your React app to language models.",
+          "node_type": "group",
+          "title": "AI & LLM Integration"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "Oversia AI Notice",
+              "description": "One-line notice that tells people they are chatting with an AI, with a React component, 35 languages and no dependencies.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Free \"You're chatting with an AI\" sign for chatbots. One line, 35 languages, no dependencies. React, web component or copy and paste.",
+                "homepage": "https://oversia.ai/ai-notice",
+                "id": 1508783215,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-12-29T10:03:09Z",
+                "open_issues": 0,
+                "owner": "sentinel-governance",
+                "repo": "ai-notice",
+                "stars": 1,
+                "topics": [
+                  "accessibility",
+                  "ai-act",
+                  "ai-disclosure",
+                  "ai-notice",
+                  "ai-transparency",
+                  "chatbot",
+                  "compliance",
+                  "eu-ai-act",
+                  "i18n",
+                  "react",
+                  "responsible-ai",
+                  "web-component"
+                ]
+              },
+              "first_seen": "2027-01-01T20:50:48.939Z"
+            }
+          ],
+          "description": "React components and hooks for chat, copilots, voice and interfaces generated by a model.",
+          "node_type": "group",
+          "title": "AI Chat & Assistants"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "Ivy Tendril",
+              "description": "Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "AI agents can now write 99% of the code. This changes what it means to be a developer. Our role shifts to knowing \"what good looks like\". To do that, we need completely new developer tools. Tendril is what replaces your IDE in an agentic era. ",
+                "homepage": "https://ivy.app",
+                "id": 1211796176,
+                "language": "C#",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-21T11:24:13Z",
+                "open_issues": 175,
+                "owner": "Ivy-Interactive",
+                "repo": "Ivy-Tendril",
+                "stars": 211,
+                "topics": [
+                  "agentic-coding",
+                  "agentic-workflow",
+                  "chatgpt",
+                  "claude-code",
+                  "codex",
+                  "gemini",
+                  "git",
+                  "opencode",
+                  "software-factory"
+                ]
+              },
+              "first_seen": "2026-09-13T16:57:23.271Z"
+            }
+          ],
+          "description": "Agents, generators and context sources that help you write React.",
+          "node_type": "group",
+          "title": "AI Coding Tools"
         }
       ],
-      "title": "Monorepo Tools"
+      "title": "Development"
     },
     {
-      "description": "Essential open-source repositories every React developer should know.",
+      "description": null,
       "items": [
         {
-          "node_type": "item",
-          "title": "React",
-          "description": "The official repository for React, maintained by Facebook.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "The library for web and native user interfaces.",
-            "homepage": "https://react.dev",
-            "id": 10270250,
-            "language": "JavaScript",
-            "license": "MIT",
-            "last_commit": "2026-12-02T10:57:36Z",
-            "open_issues": 1678,
-            "owner": "react",
-            "repo": "react",
-            "stars": 253036,
-            "topics": [
-              "declarative",
-              "frontend",
-              "javascript",
-              "library",
-              "react",
-              "ui"
-            ]
-          },
-          "first_seen": "2026-08-28T23:01:12.201Z"
+          "children": [
+            {
+              "node_type": "item",
+              "title": "React Repository",
+              "description": "Official React source code on GitHub.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The library for web and native user interfaces.",
+                "homepage": "https://react.dev",
+                "id": 10270250,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-12-31T17:22:08Z",
+                "open_issues": 1913,
+                "owner": "react",
+                "repo": "react",
+                "stars": 251827,
+                "topics": [
+                  "declarative",
+                  "frontend",
+                  "javascript",
+                  "library",
+                  "react",
+                  "ui"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            }
+          ],
+          "description": "The starting point — directly from the React team.",
+          "node_type": "group",
+          "title": "Official Resources"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "React",
+              "description": "The official repository for React, maintained by the React team.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The library for web and native user interfaces.",
+                "homepage": "https://react.dev",
+                "id": 10270250,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-12-31T17:22:08Z",
+                "open_issues": 1913,
+                "owner": "react",
+                "repo": "react",
+                "stars": 251827,
+                "topics": [
+                  "declarative",
+                  "frontend",
+                  "javascript",
+                  "library",
+                  "react",
+                  "ui"
+                ]
+              },
+              "first_seen": "2026-08-28T23:01:12.201Z"
+            }
+          ],
+          "description": "Essential open-source repositories every React developer should know.",
+          "node_type": "group",
+          "title": "GitHub Repositories"
         }
       ],
-      "title": "GitHub Repositories"
+      "title": "Learning & Community"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T11:45:50.073Z",
+    "last_updated": "2027-01-01T20:50:48.939Z",
     "original_repository_info": {
       "archived": false,
       "description": "The React developer's toolkit curated libraries, tools, and resources.",
       "homepage": "https://reacttoolkit.vercel.app",
       "id": 880326116,
-      "language": null,
+      "language": "Astro",
       "license": "MIT",
-      "last_commit": "2026-10-25T14:08:15Z",
-      "open_issues": 1,
+      "last_commit": "2026-12-27T19:24:53Z",
+      "open_issues": 2,
       "owner": "drbarzaga",
       "repo": "React-Toolkit",
-      "stars": 93,
+      "stars": 98,
       "topics": [
         "awesome",
         "awesome-list",
@@ -880,7 +1115,7 @@
         "web-development"
       ]
     },
-    "original_repository_sha": "3bcaf8da690201fa47ece07f0310c3cf995f0e6b",
+    "original_repository_sha": "5ee51ee2386fae61c0d4469c717737efcd23e717",
     "enhanced_repository": "enhansome/enhansome-React-Toolkit",
     "enhanced_repository_description": null,
     "title": "Awesome React Toolkit with stars"
